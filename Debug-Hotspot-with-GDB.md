@@ -8,7 +8,7 @@ brew install gdb
 To fix this error later: `Unable to find Mach task port for process-id 28885: (os/kern) failure (0x5).
  (please check gdb is codesigned - see taskgated(8))`, we need sign the gdb with a certificate.
 
-#### code sign GDB
+## code sign GDB
 When we install gdb from `brew`, Mac OSX requires the code sign for GDB.
 You can follow these steps:
 ```
