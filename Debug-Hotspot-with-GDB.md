@@ -76,6 +76,7 @@ You can follow these steps:
 
 > codesign -f -s  "gdb-cert"  <gnat_install_prefix>/bin/gdb
 > ... where "gdb-cert" should be replaced by the actual certificate name chosen above, and should be replaced by the location where you installed GNAT.
+
 source: https://gcc.gnu.org/onlinedocs/gcc-4.8.1/gnat_ugn_unw/Codesigning-the-Debugger.html
 
 ### Environment tab
