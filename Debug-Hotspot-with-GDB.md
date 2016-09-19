@@ -49,6 +49,15 @@ directory /opt/openjdk9/hotspot
 We require it mainly because there is a bug for CDT which cannot specify the source path for us.
 Otherwise you will see this error: `How to fix the error "No source file named ....`
 
+### create .gdbinit
+
+create a .gdbinit in current project root with the content:
+```
+handle SIGUSR1 nostop noprint
+handle SIGUSR2 nostop noprint
+handle SIGREVC nostop noprint
+```
+
 #### code sign GDB
 When we install gdb from `brew`, Mac OSX requires the code sign for GDB.
 You can follow these steps:
