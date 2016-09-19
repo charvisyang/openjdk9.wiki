@@ -3,10 +3,10 @@
 # Debug in CLI with GDB
 
 Go to `/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/hotspot/variant-server/libjvm`,
-You can find a script named `hotspot`.
+You can find a script named `hotspot`. 
+(Optional) export ALT_JAVA_HOME=/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/jdk
 ```bash
 $ cd /opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/hotspot/variant-server/libjvm
-$ export ALT_JAVA_HOME=/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/images/jdk
 $ ./hotspot -gdb Main
 ```
 
