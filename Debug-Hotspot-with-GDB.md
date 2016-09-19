@@ -42,7 +42,7 @@ You can add any java options and arguments here. The below is mine:
 ### Environment tab
 On Mac OSX, the equivalent of `LD_LIBRARY_PATH` is `DYLD_LIBRARY_PATH`.
 ```
-DYLD_LIBRARY_PATH=/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/jdk/lib
+DYLD_LIBRARY_PATH=/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/hotspot/variant-server/libjvm:/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/jdk/lib/amd64
 JAVA_HOME=/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/jdk
 CLASSPATH=.:/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/jdk/bin:${project_classpath:hotspot-probe}
 ```
