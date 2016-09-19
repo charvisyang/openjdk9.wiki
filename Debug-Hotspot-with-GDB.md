@@ -93,9 +93,10 @@ Otherwise you will see this error: `How to fix the error "No source file named .
 
 create a .gdbinit in current project root with the content:
 ```
+set logging on
+handle SIGSEGV nostop noprint
 handle SIGUSR1 nostop noprint
 handle SIGUSR2 nostop noprint
-handle SIGREVC nostop noprint
 ```
 
 
