@@ -2,11 +2,11 @@
 
 # Debug in CLI with GDB
 
-Go to `/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/hotspot/bsd_amd64_compiler2/debug`,
+Go to `/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/hotspot/variant-server/libjvm`,
 You can find a script named `hotspot`.
 ```bash
-$ cd /opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/hotspot/bsd_amd64_compiler2/debug
-$ export ALT_JAVA_HOME=/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/images/j2sdk-image
+$ cd /opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/hotspot/variant-server/libjvm
+$ export ALT_JAVA_HOME=/opt/openjdk9/build/macosx-x86_64-normal-server-slowdebug/images/jdk
 $ ./hotspot -gdb Main
 ```
 
