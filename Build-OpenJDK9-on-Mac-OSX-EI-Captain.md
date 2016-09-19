@@ -1,8 +1,18 @@
 OpenJDK9 can build using the latest Xcode, so it's easier than OpenJDK8 build.
 
-# download openjdk9
+# Download openjdk9
 ```
 hg clone http://hg.openjdk.java.net/jdk9/jdk9 openjdk9
 cd openjdk9
 bash get_source.sh
+```
+
+# Setup freetype
+
+refer to https://github.com/richdyang/openjdk8u/wiki/Build-OpenJDK8u-on-Mac-OSX-EI-Captain#setup-freetype
+
+# Build jdk
+```
+bash configure --with-freetype-include=/usr/X11/include/freetype2 --with-freetype-lib=/usr/X11/lib --with-debug-level=slowdebug --enable-debug-symbols
+make images
 ```
