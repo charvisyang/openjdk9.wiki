@@ -13,6 +13,6 @@ refer to https://github.com/richdyang/openjdk8u/wiki/Build-OpenJDK8u-on-Mac-OSX-
 
 # Build jdk
 ```
-bash configure --with-freetype-include=/usr/local/include/freetype2 --with-freetype-lib=/usr/local/lib --with-debug-level=slowdebug --with-native-debug-symbols=internal --disable-zip-debug-info --disable-warnings-as-errors 
+bash configure --with-freetype-include=/usr/local/include/freetype2 --with-freetype-lib=/usr/local/lib --with-debug-level=slowdebug --with-native-debug-symbols=internal --disable-warnings-as-errors SEPARATED_DEBUGINFO_FILES=false
 make images
 ```
