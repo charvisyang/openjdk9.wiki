@@ -82,13 +82,6 @@ You can add any java options and arguments here. The below is mine:
 ### Debugger tab
 GDB debugger: /user/local/bin/gdb
 
-Create a `.gdbinit` file in current project root. Add this line in it:
-```
-directory /opt/openjdk9/hotspot
-```
-We require it mainly because there is a bug for CDT which cannot specify the source path for us.
-Otherwise you will see this error: `How to fix the error "No source file named ....`
-
 ### create .gdbinit
 
 create a .gdbinit in current project root with the content:
@@ -99,7 +92,14 @@ handle SIGUSR1 nostop noprint
 handle SIGUSR2 nostop noprint
 ```
 
+Add this line:
+```
+directory /opt/openjdk9/hotspot
+```
+We require it mainly because there is a bug for CDT which cannot specify the source path for us.
+Otherwise you will see this error: `How to fix the error "No source file named ....`
 
+Note: on openjdk9, I still didn't fix this. But on openjdk8u, even I don't add this line, we can successfully stop in project breakpoints.
 
 ### Environment tab
 On Mac OSX, the equivalent of `LD_LIBRARY_PATH` is `DYLD_LIBRARY_PATH`.
