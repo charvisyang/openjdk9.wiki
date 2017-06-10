@@ -8,8 +8,9 @@ bash get_source.sh
 ```
 
 # Setup freetype
+`brew install freetype`
 
-refer to https://github.com/richdyang/openjdk8u/wiki/Build-OpenJDK8u-on-Mac-OSX-EI-Captain#setup-freetype
+-refer to https://github.com/richdyang/openjdk8u/wiki/Build-OpenJDK8u-on-Mac-OSX-EI-Captain#setup-freetype-
 
 # Build jdk
 ```
